@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Para o amor da minha vida ♡</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;500&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      height: 100vh;
+      background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fad0c4, #a18cd1, #fbc2eb);
+      background-size: 400% 400%;
+      animation: gradient 15s ease infinite;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+
+    @keyframes gradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+    }
+
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 6rem;
+      margin-bottom: 20px;
+      text-shadow: 0 0 20px rgba(255,255,255,0.8);
+      animation: pulse 3s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+
+    p {
+      font-size: 1.5rem;
+      max-width: 800px;
+      margin: 20px auto;
+      line-height: 1.8;
+      background: rgba(255,255,255,0.15);
+      padding: 20px 40px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+    }
+
+    .heart {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background: #ff6b6b;
+      transform: rotate(-45deg);
+      animation: float 6s infinite ease-in-out;
+    }
+
+    .heart:before,
+    .heart:after {
+      content: '';
+      width: 30px;
+      height: 30px;
+      position: absolute;
+      border-radius: 50%;
+      background: #ff6b6b;
+    }
+
+    .heart:before { top: -15px; left: 0; }
+    .heart:after { left: 15px; top: 0; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0) rotate(-45deg); opacity: 0.8; }
+      50% { transform: translateY(-100vh) rotate(-45deg); opacity: 0; }
+    }
+
+    .btn {
+      margin-top: 40px;
+      padding: 15px 40px;
+      font-size: 1.4rem;
+      background: rgba(255,255,255,0.3);
+      border: 2px solid #fff;
+      border-radius: 50px;
+      color: white;
+      cursor: pointer;
+      transition: all 0.4s;
+      backdrop-filter: blur(10px);
+    }
+
+    .btn:hover {
+      background: #fff;
+      color: #ff6b6b;
+      transform: scale(1.1);
+      box-shadow: 0 0 30px rgba(255,255,255,0.8);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 30px;
+      font-size: 1.2rem;
+      font-weight: 500;
+      background: rgba(255,255,255,0.25);
+      padding: 10px 30px;
+      border-radius: 50px;
+      backdrop-filter: blur(10px);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Meu amor,</h1>
+    
+    <p>
+      Você é a pessoa mais incrível que já cruzou o meu caminho.  
+      Todo dia ao seu lado é um presente que eu nunca mereci, mas que agradeço todos os dias.  
+      Você faz meu coração bater mais forte, meu dia ficar mais leve e minha vida valer a pena.  
+      Eu te amo mais do que consigo colocar em palavras…  
+      mas mesmo assim vou passar a vida inteira tentando te mostrar isso. ♡
+      Você é o amor da minha vida e eu nunca vou poder te agradecer com palavras ou gestos o quanto
+      sou grato por ter você comigo. Layane, eu te amo, eu te lobo. My dream girl♡♡
+    </p>
+
+    <p style="font-size:2rem; margin:40px 0;">
+      Você aceita ser minha pra sempre?
+    </p>
+
+    <!-- BOTÃO QUE ABRE GHOST GIRL DO LIL PEEP -->
+    <button class="btn" onclick="window.open('https://youtu.be/tc5Blan1f8o?si=tJGjJh1M8lT83Nt4', '_blank')">
+      SIM, EU ACEITO! 💕
+    </button>
+
+   
+  </div>
+
+<div>
+    <footer>
+    
+      Feito com todo o amor do mundo por eu nerd favorito ❤️
+    
+    </footer>
+</div>
+
+  <!-- Corações flutuantes -->
+  <script>
+    setInterval(() => {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = 4 + Math.random() * 4 + 's';
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 8000);
+    }, 300);
+  </script>
+</body>
+</html>
